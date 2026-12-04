@@ -12,6 +12,37 @@ Kotini (My Home) is a bilingual academic smart home prototype that brings everyd
 
 > **Simulation only.** No real devices, camera feeds, emergency services or external smart home APIs are connected. This is not a production or safety-critical system.
 
+## Interface preview
+
+Actual screenshots from the English-language web prototype, provided by the project author. The dashboard brings together the main smart home functions in a single view.
+
+<picture><img src="screenshots/home-dashboard.png" alt="Home dashboard: Overview of home modes, device status and navigation." width="100%"></picture>
+
+### Key interactions
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center"><b>Room heating</b><br><picture><img src="screenshots/heating-view.png" alt="Room heating: Room selection and target temperature controls." width="100%"></picture><br><sub>Room selection and target temperature controls.</sub></td>
+<td width="50%" valign="top" align="center"><b>Room lighting</b><br><picture><img src="screenshots/lighting-view.png" alt="Room lighting: Room-specific lighting state and on/off control." width="100%"></picture><br><sub>Room-specific lighting state and on/off control.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><b>EV charging</b><br><picture><img src="screenshots/car-charging-view.png" alt="EV charging: Illustrative charge level and cable connection state." width="100%"></picture><br><sub>Illustrative charge level and cable connection state.</sub></td>
+<td width="50%" valign="top" align="center"><b>Camera recordings</b><br><picture><img src="screenshots/cameras-view.png" alt="Camera recordings: Simulated camera image, timeline and motion-event shortcuts." width="100%"></picture><br><sub>Simulated camera image, timeline and motion-event shortcuts.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><b>Door unlock confirmation</b><br><picture><img src="screenshots/front-door-confirmation.png" alt="Door unlock confirmation: Confirmation dialog with simulated door-view image and relock notice." width="100%"></picture><br><sub>Confirmation dialog with simulated door-view image and relock notice.</sub></td>
+<td width="50%" valign="top" align="center"><b>Water safety</b><br><picture><img src="screenshots/water-safety-view.png" alt="Water safety: Leak sensor status and illustrative consumption chart." width="100%"></picture><br><sub>Leak sensor status and illustrative consumption chart.</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><b>Fire safety</b><br><picture><img src="screenshots/fire-safety-view.png" alt="Fire safety: Smoke alarm status and simulated emergency action." width="100%"></picture><br><sub>Smoke alarm status and simulated emergency action.</sub></td>
+<td width="50%" valign="top" align="center"><b>Help and test scenarios</b><br><picture><img src="screenshots/help-view.png" alt="Help and test scenarios: Instructions and controls for simulating fault conditions." width="100%"></picture><br><sub>Instructions and controls for simulating fault conditions.</sub></td>
+</tr>
+</table>
+
+**[Explore the complete interface gallery — 17 screenshots](docs/interface-gallery.md)** for scheduling dialogs, safety confirmations, system feedback, fault recovery and language selection.
+
+The screenshots document visible prototype states, not a completed functional, accessibility or mobile test suite. All device and emergency interactions are simulated.
+
 ## Explore the prototype
 
 | Feature | Implemented interaction |
@@ -62,7 +93,10 @@ smart-home-platform/
 │   ├── requirements.md
 │   ├── architecture.md
 │   ├── test-plan.md
-│   └── roadmap.md
+│   ├── roadmap.md
+│   └── interface-gallery.md
+├── screenshots/
+│   └── 17 PNG screenshots
 └── public/
     ├── index.html
     ├── style.css
@@ -87,6 +121,7 @@ For cloud deployment, the included Wrangler configuration points to `public/`. D
 - [Architecture and technical limitations](docs/architecture.md)
 - [Verification and manual test plan](docs/test-plan.md)
 - [Prioritized development roadmap](docs/roadmap.md)
+- [Complete interface gallery](docs/interface-gallery.md)
 
 ## Current limitations
 

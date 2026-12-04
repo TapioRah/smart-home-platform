@@ -7,6 +7,23 @@
 - Browser execution: attempted with local Chromium, but navigation was blocked by the execution environment. No interactive test pass is claimed.
 - Public Cloudflare and Figma links: provided by the author; accessibility to external visitors has not been independently verified.
 
+## Screenshot evidence supplied after initial packaging
+
+The author provided 17 screenshots of the English-language prototype. See the [interface gallery](interface-gallery.md). The following observations are supported by the images; they do not establish that the full corresponding test case passed.
+
+| Related test | Visible evidence | Still to verify |
+| --- | --- | --- |
+| T01 | English dashboard and language selection | Reload persistence and both languages |
+| T02–T03 | Heating and lighting controls | State changes and boundary values |
+| T04–T05 | Heating, lighting and charging schedule forms; empty schedule list | Saving, editing, validation, toggling and deletion |
+| T06 | Camera recording view with timestamp and timeline | Selecting events and changing timestamps |
+| T07 | Unlock confirmation and 15-second relock notice | Actual timed relock in the simulation |
+| T08–T09 | Help controls and a reconnect-lock state | Error displays and recovery for each scenario |
+| T10 | Confirmation warning and simulated-call feedback | Independent repeat of the complete workflow |
+| T11–T12 | No direct evidence | Mobile, keyboard interaction and state reset/persistence |
+
+Manual test statuses below remain unchanged because screenshots alone do not establish complete test execution.
+
 ## Manual test cases
 
 Run in a normal browser against the local app or published demo. Record actual outcomes and screenshots after execution.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Smart Home Management Platform</title><desc id="desc">Kotini — interactive smart home prototype</desc>
+<defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#2456A6"/></linearGradient></defs>
+<rect width="1200" height="280" rx="25" fill="url(#g)"/>
+<g stroke="#fff" opacity=".1" fill="none"><circle cx="1090" cy="140" r="100"/><circle cx="1090" cy="140" r="145"/><circle cx="1090" cy="140" r="190"/></g>
+<g transform="translate(64 83)" stroke="#dbeafe" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 54 62 0 124 54 M15 43v87h94V43 M49 130V86h26v44"/><path d="M38 52q24-22 48 0 M47 64q15-13 30 0"/><circle cx="62" cy="75" r="2"/></g>
+<g font-family="Arial, sans-serif"><text x="235" y="67" fill="#b9d1ff" font-size="20" letter-spacing="3">KOTINI / MY HOME</text><text x="235" y="127" fill="white" font-size="42" font-weight="700">Smart Home Management</text><text x="235" y="176" fill="white" font-size="42" font-weight="700">Platform</text><text x="235" y="224" fill="#dbeafe" font-size="21">UX design  ·  Web development  ·  Cloud deployment</text></g></svg>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fi">
+<head>
+    <!-- Sivun perustiedot ja tyylitiedosto -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kotini – Älykoti</title>
+    <link rel="stylesheet" href="./style.css?v=4">
+</head>
+<body>
+    <!-- Sivupalkki ja navigointi -->
+    <div class="layout">
+        <aside>
+            <div class="brand" id="brand">⌂ Kotini</div>
+            <div class="language-picker"><label id="language-label" for="language">Kieli / Language</label><select id="language" onchange="setLanguage(this.value)"><option value="fi">🇫🇮 Suomi</option><option value="en">🇬🇧 English</option></select></div>
+            <nav id="nav"></nav>
+            <p id="sidebar-info" style="font-size:13px;color:#c5d3eb">Älykodin hallinta<br>3h + k · Simulaatio</p>
+        </aside>
+
+        <!-- JavaScript muodostaa aktiivisen näkymän tähän -->
+        <main id="main"><p>Älykoti latautuu…</p><noscript>Ota JavaScript käyttöön selaimessa.</noscript></main>
+    </div>
+
+    <!-- Vahvistusikkunat ja saavutettavat tilailmoitukset -->
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <!-- Sovelluksen toiminnallisuus -->
+    <script src="./script.js?v=4"></script>
+</body>
+</html>

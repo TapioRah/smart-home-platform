@@ -1,0 +1,8 @@
+{
+    // Cloudflare Workers -julkaisun asetukset
+    "name": "alykoti",
+    "compatibility_date": "2026-11-27",
+    // Vain public-kansion tiedostot julkaistaan selaimelle
+    "assets": { "directory": "./public" },
+    "workers_dev": true
+}
